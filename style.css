@@ -1,0 +1,244 @@
+.hero-section {
+    background-image: url("image%20background/pexels-kindelmedia-8276910.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-section .container {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 650px;
+}
+
+.hero-section h1,
+.hero-section p {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+#customItem {
+    border: 1px solid #71866B;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#customItem:focus {
+    border-color: #71866B;
+    box-shadow: 0 0 0 0.2rem rgba(113, 134, 107, 0.2);
+}
+
+#addCustomItemBtn {
+    background-color: #71866B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 18px;
+}
+
+#addCustomItemBtn:hover {
+    background-color: #596D54;
+}
+#packingItems h4 {
+    color: #343B32;
+    font-weight: 700;
+    border-bottom: 2px solid #D9C8AD;
+    padding-bottom: 8px;
+    margin-top: 22px;
+}
+#packingItems .list-group-item {
+    background-color: #F5F0E6;
+    border: 1px solid #D9C8AD;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    padding: 12px;
+}
+#packingProgress {
+    background-color: #71866B;
+    transition: width 0.4s ease;
+}
+.btn-success {
+    background-color: #71866B;
+    border-color: #71866B;
+}
+
+.btn-success:hover {
+    background-color: #596D54;
+    border-color: #596D54;
+}
+
+.btn-outline-success {
+    color: #596D54;
+    border-color: #71866B;
+}
+
+.btn-outline-success:hover {
+    background-color: #71866B;
+    border-color: #71866B;
+    color: white;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+.card {
+    border: none;
+    border-radius: 16px;
+    background-color: #FFFDF8;
+    box-shadow: 0 4px 15px rgba(52, 59, 50, 0.10);
+    padding: 10px;
+}
+
+.card h2,
+.card h3 {
+    color: #343B32;
+}
+
+.card p {
+    line-height: 1.6;
+}body {
+    background-color: #F5F0E6;
+}
+
+section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.container {
+    max-width: 1250px;
+    width: 95%;
+}
+h1 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+}
+
+h2, h3 {
+    font-size: 2rem;
+    letter-spacing: 1.5px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background-color: #71866B;
+    margin: 8px auto 0;
+        border-radius: 5px;
+}
+#packingItems h4 i {
+    color: #71866B;
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+.form-control,
+.form-select {
+    border: 1px solid #D9C8AD;
+    border-radius: 10px;
+    padding: 11px 14px;
+    background-color: #FFFDF8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #71866B;
+    box-shadow: 0 0 0 0.2rem rgba(113, 134, 107, 0.15);
+}
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(52, 59, 50, 0.15);
+}
+#packingProgress {
+    height: 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.progress {
+    height: 18px;
+    border-radius: 20px;
+    background-color: #D9C8AD;
+    overflow: hidden;
+}
+#activityOptions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+@media (max-width: 576px) {
+    #activityOptions {
+        grid-template-columns: 1fr;
+    }
+}
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #343B32;
+    color: #F5F0E6;
+    padding: 30px 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar h3 {
+    color: #F5F0E6;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #F5F0E6;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.sidebar a:hover {
+    background-color: #596D54;
+}
+
+.dashboard-content {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar a {
+        margin-bottom: 0;
+    }
+}
